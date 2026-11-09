@@ -44,6 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <ThemeInitScript />
+        <script src="https://analytics.ahrefs.com/analytics.js" data-key="VUedDoqJkqtkWoE6YRvO5Q" async></script>
       </head>
       <body className="min-h-full flex flex-col">
         <AppProviders>
