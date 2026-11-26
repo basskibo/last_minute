@@ -45,6 +45,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <ThemeInitScript />
         <script src="https://analytics.ahrefs.com/analytics.js" data-key="VUedDoqJkqtkWoE6YRvO5Q" async></script>
+        {/* GA4: the shared property for all jageticbojan.com sites */}
+        <script src="https://www.googletagmanager.com/gtag/js?id=G-XH76YK5N9K" async></script>
+        <script dangerouslySetInnerHTML={{ __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());if(/(^|\\.)jageticbojan\\.com$/.test(location.hostname))gtag('config','G-XH76YK5N9K')" }} />
       </head>
       <body className="min-h-full flex flex-col">
         <AppProviders>
